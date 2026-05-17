@@ -29,10 +29,10 @@ class Course(NamedTuple):
         params = {}
         if limit is not None:
             q += ' LIMIT + %(limit)s '
-            params['limit'] = limit
+            params['limit'] = int(limit)
         if offset is not None:
             q += ' OFFSET + %(offset)s '
-            params['offset'] = offset
+            params['offset'] = int(offset)
         async with conn.cursor() as cur:
             await cur.execute(q, **params)
             result = await cur.fetchall()
