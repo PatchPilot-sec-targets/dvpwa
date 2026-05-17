@@ -1,6 +1,6 @@
 db:
   user: postgres
-  password: postgres
+  password: <YOUR_SECURE_PASSWORD_HERE>
   host: postgres
   port: 5432
   database: sqli
