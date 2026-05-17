@@ -40,6 +40,7 @@ async def index(request: Request):
             user = await User.get_by_username(conn, username)
         if user and user.check_password(password):
             session['user_id'] = user.id
+            await session.new_session()
             auth_user = user
         else:
             errors.append('Invalid username or password')
