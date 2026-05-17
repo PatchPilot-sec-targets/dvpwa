@@ -21,7 +21,7 @@ def init(argv):
     config = commandline.config_from_options(options, CONFIG_SCHEMA)
 
     app = Application(
-        debug=True,
+        debug=False,
         middlewares=[
             session_middleware,
             # csrf_middleware,
