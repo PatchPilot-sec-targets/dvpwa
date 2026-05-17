@@ -24,7 +24,7 @@ def init(argv):
         debug=True,
         middlewares=[
             session_middleware,
-            # csrf_middleware,
+            csrf_middleware,
             error_middleware,
         ]
     )
